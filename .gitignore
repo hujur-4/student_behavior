@@ -72,6 +72,4 @@ frontend/.vite/
 Thumbs.db
 desktop.ini
 
-# Logs and runtime databases
-*.log
-backend/data/violations_log.json
+
