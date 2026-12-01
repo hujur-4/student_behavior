@@ -1,0 +1,76 @@
+{
+  "history": {
+    "9990": {
+      "name": "raj",
+      "incident_count": 1,
+      "last_incident_time": 1793901305.3573902
+    },
+    "Unknown_2": {
+      "name": "Unregistered Person",
+      "incident_count": 1,
+      "last_incident_time": 1793901323.6171408
+    },
+    "Unknown_3": {
+      "name": "Unregistered Person",
+      "incident_count": 1,
+      "last_incident_time": 1793901337.4325478
+    },
+    "Unknown_4": {
+      "name": "Unregistered Person",
+      "incident_count": 1,
+      "last_incident_time": 1793901365.9417186
+    },
+    "Unknown_5": {
+      "name": "Unregistered Person",
+      "incident_count": 1,
+      "last_incident_time": 1793901382.786109
+    }
+  },
+  "logs": [
+    {
+      "student_id": "9990",
+      "name": "raj",
+      "incident_number": 1,
+      "timestamp": 1793901305.3573902,
+      "readable_time": "2026-11-05 23:25:05",
+      "violation_type": "ID_STRAP_MISSING",
+      "is_new_incident": true
+    },
+    {
+      "student_id": "Unknown_2",
+      "name": "Unregistered Person",
+      "incident_number": 1,
+      "timestamp": 1793901323.6171408,
+      "readable_time": "2026-11-05 23:25:23",
+      "violation_type": "ID_STRAP_MISSING",
+      "is_new_incident": true
+    },
+    {
+      "student_id": "Unknown_3",
+      "name": "Unregistered Person",
+      "incident_number": 1,
+      "timestamp": 1793901337.4325478,
+      "readable_time": "2026-11-05 23:25:37",
+      "violation_type": "ID_STRAP_MISSING",
+      "is_new_incident": true
+    },
+    {
+      "student_id": "Unknown_4",
+      "name": "Unregistered Person",
+      "incident_number": 1,
+      "timestamp": 1793901365.9417186,
+      "readable_time": "2026-11-05 23:26:05",
+      "violation_type": "ID_STRAP_MISSING",
+      "is_new_incident": true
+    },
+    {
+      "student_id": "Unknown_5",
+      "name": "Unregistered Person",
+      "incident_number": 1,
+      "timestamp": 1793901382.786109,
+      "readable_time": "2026-11-05 23:26:22",
+      "violation_type": "ID_STRAP_MISSING",
+      "is_new_incident": true
+    }
+  ]
+}
