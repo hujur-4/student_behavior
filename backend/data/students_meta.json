@@ -34,5 +34,11 @@
     "name": "raj",
     "department": "Computer Science",
     "enrolled_at": "2026-11-05T17:52:23"
+  },
+  {
+    "student_id": "u6",
+    "name": "baig",
+    "department": "Computer Science",
+    "enrolled_at": "2026-12-25T18:02:59"
   }
 ]

@@ -1,3 +1,4 @@
+import threading
 import torch
 import cv2
 import numpy as np
@@ -7,17 +8,34 @@ from facenet_pytorch import InceptionResnetV1
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
 embedding_model = None
+_model_lock = threading.Lock()
+
+def _load_inception_resnet_v1():
+    """Load InceptionResnetV1 with weights_only=False for PyTorch 2.6+ compatibility."""
+    original_torch_load = torch.load
+
+    def _compat_torch_load(*args, **kwargs):
+        kwargs.setdefault("weights_only", False)
+        return original_torch_load(*args, **kwargs)
+
+    torch.load = _compat_torch_load
+    try:
+        return InceptionResnetV1(pretrained='vggface2').eval().to(device)
+    finally:
+        torch.load = original_torch_load
 
 def get_embedding_model():
     global embedding_model
     if embedding_model is None:
-        try:
-            print("Loading InceptionResnetV1 (vggface2) model on device:", device)
-            embedding_model = InceptionResnetV1(pretrained='vggface2').eval().to(device)
-            print("InceptionResnetV1 loaded successfully.")
-        except Exception as e:
-            print(f"Error loading InceptionResnetV1 model: {e}")
-            embedding_model = None
+        with _model_lock:
+            if embedding_model is None:
+                try:
+                    print("Loading InceptionResnetV1 (vggface2) model on device:", device)
+                    embedding_model = _load_inception_resnet_v1()
+                    print("InceptionResnetV1 loaded successfully.")
+                except Exception as e:
+                    print(f"Error loading InceptionResnetV1 model: {e}")
+                    embedding_model = None
     return embedding_model
 
 def extract_face_embedding_crop(face_crop: np.ndarray) -> list:
