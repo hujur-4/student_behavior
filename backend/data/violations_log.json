@@ -2,8 +2,8 @@
   "history": {
     "9990": {
       "name": "raj",
-      "incident_count": 1,
-      "last_incident_time": 1793901305.3573902
+      "incident_count": 2,
+      "last_incident_time": 1798221753.9920874
     },
     "Unknown_2": {
       "name": "Unregistered Person",
@@ -69,6 +69,15 @@
       "incident_number": 1,
       "timestamp": 1793901382.786109,
       "readable_time": "2026-11-05 23:26:22",
+      "violation_type": "ID_STRAP_MISSING",
+      "is_new_incident": true
+    },
+    {
+      "student_id": "9990",
+      "name": "raj",
+      "incident_number": 2,
+      "timestamp": 1798221753.9920874,
+      "readable_time": "2026-12-25 23:32:33",
       "violation_type": "ID_STRAP_MISSING",
       "is_new_incident": true
     }
